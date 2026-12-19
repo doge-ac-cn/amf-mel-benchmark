@@ -3,7 +3,7 @@
 # C in {1e-2, 1} (point estimates; descriptive robustness framing, no per-pair CIs —
 # the 6 melanoma-targeted pairs already carry paired CIs from scripts/q11_robustness.py).
 # Diagonals per target per C follow the q4 fixed-C convention (5-fold SGKF, bin-stratified).
-# Run from repo root: ~/.venvs/amf-mel/bin/python scripts/q11c_allpairs.py
+# Run from repo root: python scripts/q11c_allpairs.py
 import json
 import os
 import numpy as np

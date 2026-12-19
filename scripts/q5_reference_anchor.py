@@ -2,14 +2,14 @@
 # Q5 锚行 B：官方 Track 2 参考算法（EfficientNetV2-M）同划分复跑
 # B1（文献参照上限）：官方发布 fold3 权重在 Q3 外折测试集上推理——官方训练总体覆盖本仓
 #   外折"测试侧"裁片（内部折划分未公开不可精确核验），只作带污染披露的文献参照行，
-#   禁止与嵌套 CV 行同表比显著性（§7.1 口径）。
+#   禁止与嵌套 CV 行同表比显著性。
 # B2（同划分干净锚行）：同架构（timm efficientnetv2_m + 单 logit sigmoid 头）ImageNet 预训练，
 #   在 Q3 外折训练侧重训——官方仅公开推理容器（训练超参未公开），训练配置为本仓常规固定配置并披露：
 #   AdamW lr 1e-4 wd 1e-4、batch 64、≤30 epoch、早停=内层验证折 BA patience 10、类加权 BCE(pos_weight)、
 #   预处理与官方 inference.py 逐字一致（Resize 224 双线性 + ImageNet 归一化，p_atyp=1−sigmoid(logit)）。
 
 #   外层训满 max(5, med_ep) 轮取最终权重——v1 运行 med_ep 分布 10×1+2×2+3×{10,12,12}（12/15 折 <5），
-#   小样本+类加权下内层 BA 峰值常在第 1 轮，外层仅训 1 epoch 属欠训练混杂（v1 报告 §主发现3、脚注 ‡）；
+#   小样本+类加权下内层 BA 峰值常在第 1 轮，外层仅训 1 epoch 属欠训练混杂；
 #   仅改外层，内层早停信号（内层验证折 BA）不动=单变量修订，保 v1/v2 可比。
 # 阈值口径：官方 THRESHOLD=0.5 施于 p_normal（等价 p_atyp 0.5，与我们 AMF 概率阈值一致）。
 # 用法：python scripts/q5_reference_anchor.py [--smoke]  （须在仓库根执行）
@@ -209,7 +209,7 @@ summary = dict(
                               per_fold=b1_folds,
                               contamination_disclosure="官方 fold3 权重在 MIDOG 2025 训练集上训练，"
                               "其训练总体覆盖本仓外折\"测试侧\"裁片（此为 B1 虚高的学理根源；"
-                              "内部折划分未公开不可精确核验），仅作文献参照上限，禁止与嵌套 CV 行同表比显著性（§7.1）",
+                              "内部折划分未公开不可精确核验），仅作文献参照上限，禁止与嵌套 CV 行同表比显著性",
                               magnitude_note="BA 0.919 vs 挑战 pooled 0.908：域内无域移+权重见过本域训练数据，"
                               "略高合理；不得解读为超越冠军方案"),
     b2_same_split=dict(recipe=f"ImageNet 预训练→本仓外折重训；AdamW lr1e-4 wd1e-4 batch64 ≤30ep patience10 类加权BCE；"

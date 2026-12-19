@@ -1,13 +1,13 @@
 ablation,ba,ci_lo,ci_hi,dba_vs_main,dba_ci_lo,dba_ci_hi,note
-A3_resolution_126px,0.5910964741046728,0.5493990782153192,0.6387407024984483,0.04447774853175146,0.003958026289347066,0.07697727517934468,128 不被 patch14 整除→126(9×14)；主配置 224=0.6356（Q3 冻结）
-A5_class_weight_None,0.6405992216918757,0.6055917704263889,0.6715979014811846,-0.005024999055451396,-0.03411625825728161,0.029165756029275715,balanced 侧=Q3 主配置 0.6356（其网格含两口径）
-A6_row_level_leaky,0.6518582421319093,0.6077483813886458,0.6790785963194477,-0.01628401949548508,-0.04756679395974273,0.03182079088049157,行级乱分（无切片分组）：泄漏可利用幅度的量化披露（非性能保险论证）
-A7_full7domains_nested,0.6828881507921339,0.6646326177170689,0.6989493747287974,,,,"全 11,937 行嵌套 CV；6域→j 行=Q4 pool6 补充行；测试集不同故无配对 Δ"
-A8_drop_AMF0_slides,0.6472485917303092,0.6027617968913567,0.687006611587989,-0.011674369093884973,-0.03754094947359013,0.018402133241356054,剔除 10 张 AMF=0 切片（剩 35 张/1118 行）；ΔBA=主配置在同一剩余行上的配对差
-A9_drop_disagreement_rows,0.6561204061204061,0.6117337108813172,0.7020779339850549,-0.02054618348398185,-0.039308369912271275,0.021035345510009153,剔除 172 行专家分歧行；ΔBA=主配置在同一剩余行上的配对差
-A10_main_oof_on_3experts,0.6197444726350128,0.5267749338895514,0.6695390298879593,,,,n=449（主配置 OOF 分层描述）
-A10_main_oof_on_2experts,0.6434678926676263,0.5936052942250656,0.68977398249834,,,,n=701（主配置 OOF 分层描述）
-A10_main_oof_on_agree_rows,0.6484341484341485,0.5993198216990239,0.6866727506462981,,,,n=978（主配置 OOF 分层描述）
-A10_main_oof_on_disagree_rows,0.5619711299153808,0.4570748828085585,0.6600699898611984,,,,n=172（主配置 OOF 分层描述）
-A11_majority_tie_rows,,,,,,,"平票行=0（全库 7,127 个 2 专家行 e1==e2 恒成立），敏感性无对象—— 在册"
-A12_lora_no_grid,,,,,,,LoRA-lite 单配置不做网格（§5.2 冻结），消融豁免声明
+A3_resolution_126px,0.5910964741046728,0.5493990782153192,0.6387407024984483,0.04447774853175146,0.003958026289347066,0.07697727517934468,128 is not divisible by patch size 14 so 126 (9×14) was used; main configuration at 224 = 0.6356 (frozen at Q3)
+A5_class_weight_None,0.6405992216918757,0.6055917704263889,0.6715979014811846,-0.005024999055451396,-0.03411625825728161,0.029165756029275715,balanced arm = Q3 main configuration 0.6356 (its grid covered both class-weight settings)
+A6_row_level_leaky,0.6518582421319093,0.6077483813886458,0.6790785963194477,-0.01628401949548508,-0.04756679395974273,0.03182079088049157,Row-level shuffling without slide grouping: quantification of the exploitable leakage headroom (not a performance argument)
+A7_full7domains_nested,0.6828881507921339,0.6646326177170689,0.6989493747287974,,,,"Nested CV on all 11,937 rows; rows 6 domains → j are the supplementary Q4 pool-6 rows; no paired Δ because the test sets differ"
+A8_drop_AMF0_slides,0.6472485917303092,0.6027617968913567,0.687006611587989,-0.011674369093884973,-0.03754094947359013,0.018402133241356054,10 slides with AMF = 0 dropped (35 slides / 1118 rows remain); ΔBA = paired difference of the main configuration on the same retained rows
+A9_drop_disagreement_rows,0.6561204061204061,0.6117337108813172,0.7020779339850549,-0.02054618348398185,-0.039308369912271275,0.021035345510009153,172 rows with disagreeing expert labels dropped; ΔBA = paired difference of the main configuration on the same retained rows
+A10_main_oof_on_3experts,0.6197444726350128,0.5267749338895514,0.6695390298879593,,,,n = 449 (descriptive stratum of the main-configuration out-of-fold predictions)
+A10_main_oof_on_2experts,0.6434678926676263,0.5936052942250656,0.68977398249834,,,,n = 701 (descriptive stratum of the main-configuration out-of-fold predictions)
+A10_main_oof_on_agree_rows,0.6484341484341485,0.5993198216990239,0.6866727506462981,,,,n = 978 (descriptive stratum of the main-configuration out-of-fold predictions)
+A10_main_oof_on_disagree_rows,0.5619711299153808,0.4570748828085585,0.6600699898611984,,,,n = 172 (descriptive stratum of the main-configuration out-of-fold predictions)
+A11_majority_tie_rows,,,,,,,"Tie rows = 0 (e1 == e2 holds throughout the 7,127 two-expert rows of the corpus); the sensitivity analysis has no object"
+A12_lora_no_grid,,,,,,,LoRA-lite runs a single configuration without a grid search (fixed in advance); stated as an exemption from the ablation grid

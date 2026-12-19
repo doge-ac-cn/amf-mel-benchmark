@@ -3,7 +3,7 @@
 #   导致 A6-A9 全跑在 None-only 网格上）。v2 变更：
 #   - 网格作为参数显式传入（GRID_FULL=Q3 同款 / GRID_NONE），无全局变异；
 #   - each ablation's OOF predictions are written to outputs/ablations_oof.csv.gz;
-#   - 每行报告 slide 级 bootstrap 95%CI；与主配置存在配对关系的项给 ΔBA+配对 CI（§7.2 要求）；
+#   - 每行报告 slide 级 bootstrap 95%CI；与主配置存在配对关系的项给 ΔBA+配对 CI；
 #   - A7 无配对主配置（不同测试集）→ 仅自身 CI；A10=主配置 OOF 分层描述（无 Δ）。
 # 统一 UNI2-h + H1 线性探针；Q3 同款外5内3 SGKF（分组+分箱分层）、阈值 0.5、seed 0。
 # 用法：python scripts/q_ablations.py [--smoke]
@@ -98,7 +98,7 @@ def slide_boot_ci(y, groups, p, n_boot=N_BOOT, seed_extra=b""):
     return np.percentile(bas, [2.5, 97.5])
 
 def paired_dba_ci(sub, p_abl, seed_extra=b""):
-    """ΔBA = BA_main − BA_abl（同一重采样索引，§8.2）。主 OOF 按 row_id 对齐到 sub。"""
+    """ΔBA = BA_main − BA_abl（同一重采样索引）。主 OOF 按 row_id 对齐到 sub。"""
     pm = sub[["row_id"]].merge(main_oof, on="row_id")["p_main"].to_numpy()
     y = sub["y"].to_numpy()
     groups = sub["filename"].to_numpy()
@@ -219,10 +219,10 @@ for label, sub_m in [("3experts", q3m[q3m["n_experts"] == 3]),
 # A11/A12 声明行
 results.append(dict(ablation="A11_majority_tie_rows", ba=np.nan, ci_lo=np.nan, ci_hi=np.nan,
                     dba_vs_main=np.nan, dba_ci_lo=np.nan, dba_ci_hi=np.nan,
-                    note="平票行=0（全库 7,127 个 2 专家行 e1==e2 恒成立），敏感性无对象—— 在册"))
+                    note="平票行=0（全库 7,127 个 2 专家行 e1==e2 恒成立），敏感性无对象"))
 results.append(dict(ablation="A12_lora_no_grid", ba=np.nan, ci_lo=np.nan, ci_hi=np.nan,
                     dba_vs_main=np.nan, dba_ci_lo=np.nan, dba_ci_hi=np.nan,
-                    note="LoRA-lite 单配置不做网格（§5.2 冻结），消融豁免声明"))
+                    note="LoRA-lite 单配置不做网格（预先冻结），消融豁免声明"))
 
 res = pd.DataFrame(results)
 res.to_csv("outputs/ablations_s2.csv", index=False)

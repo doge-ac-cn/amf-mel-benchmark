@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 
-# 矩阵语义（§5.3 ΔBA 定义式）：单元 (i,j) = 源域 i 全量训练模型在目标域 j 全部病例上的 BA；
+# 矩阵语义（ΔBA 定义式）：单元 (i,j) = 源域 i 全量训练模型在目标域 j 全部病例上的 BA；
 #   对角 (j,j) = j 域自身分组 CV（5 折 SGKF，同配置同规则）pooled OOF BA；
 #   ΔBA(→j 的非对角) = BA_对角(j) − BA(i→j)；对角与非对角均在 j 域全部病例上估计。
 
@@ -10,9 +10,9 @@
 
 # 解释量：CKA-ΔBA（42 域对；CKA=协方差版线性 CKA，因各域样本不相交，标准 CKA 的
 #   Gram 矩阵不可用——以各域中心化特征协方差矩阵 1536×1536 为数据矩阵计算 Kornblith 线性 CKA，
-#   比较特征共现结构；实现与理由记 q4_report）；Spearman ρ + 7 域 block bootstrap 95%CI
+#   比较特征共现结构；实现与理由见 q4_cka_delta_spearman.json）；Spearman ρ + 7 域 block bootstrap 95%CI
 #   + 域级置换检验（置换 ΔBA 矩阵的域标签，保持矩阵结构，10,000 次）。
-# 配对 CI（§8.2 同一重采样索引）：对每个目标 j，按 j 域切片重采样同时计算 BA_对角 与 BA(i→j)。
+# 配对 CI（同一重采样索引）：对每个目标 j，按 j 域切片重采样同时计算 BA_对角 与 BA(i→j)。
 
 # 用法：python scripts/q4_lodo_matrix.py [--smoke]  （须在仓库根执行）
 import argparse, hashlib, json, os, sys, time, zlib
@@ -60,7 +60,7 @@ sel = pd.read_csv("outputs/q3_selected_hypers.csv")
 main_sel = sel[(sel["fm"] == FM) & (sel["head"] == "H1_lr") & (sel["class_weight"] == "balanced")]
 c_vals = sorted(float(c) for c in main_sel["C"])
 c_lock = float(np.median(c_vals))
-lock = dict(protocol=" §5.3  fixed-value option（；顺序执行无，于 Q4 开跑时锁定）",
+lock = dict(protocol="fixed value option (locked when the transfer matrix was computed)",
 
             fm=FM, head="H1_lr", C=c_lock, class_weight="balanced", threshold=THR,
             derivation=f"Q3 {FM}/H1_lr balanced 外折选中 C 列表={c_vals} → 中位数（中位稳定档）",

@@ -84,7 +84,7 @@ loeo.to_csv("outputs/q8_loeo_pairs.csv.gz", index=False, compression="gzip")
 json.dump(dict(tie_excluded_pairs=tie_log["excluded_tie_pairs"],
                definition="e vs 其余可用专家多数票；2专家行每行2比较对；3专家行他人平票剔除",
                kappa_note="Cohen's κ 按 2×2（AMF/NMF）逐专家×分层计算；ALL 行不定义 κ",
-               external_anchor="κ=0.195 为跨文献外部锚点（ §3.1）；本表不与之比较",
+               external_anchor="κ=0.195 为跨文献外部锚点；本表不与之比较",
 
                source_csv_sha256=hashlib.sha256(open(CSV, "rb").read()).hexdigest(),
                index_sha256=hashlib.sha256(open("outputs/feature_index.csv", "rb").read()).hexdigest()),

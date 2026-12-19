@@ -4,11 +4,11 @@
   "ci_lo_of_dba_vs_main": -0.007022051243128574,
   "ci_hi_of_dba_vs_main": 0.09150885017150714,
   "ba_oracle_target_fit": 0.6608209597454336,
-  "oracle_note": "oracle=目标域全切片拟合 stain，§7.2 单列上界，不参与任何主张",
-  "note": "Macenko 仅训练切片拟合（每片≤200px）；主协议（关）=0.6356；FM=UNI2-h 主配置臂",
+  "oracle_note": "oracle = stain matrix fitted on whole slides of the target domain; listed separately as an upper bound and used in no claim",
+  "note": "Macenko fitted on training slides only (at most 200 px per slide); main protocol (stain normalization off) = 0.6356; FM = UNI2-h main configuration arm",
   "smoke": false,
   "wall_sec": 1339.5,
   "index_sha256": "8a3d1b0962a728a1493f3871cb6bad5c15e03062eb0367493b7e71a1ce188e7c",
-  "dba_ci_note": "非配对口径：常数主配置冻结值 0.6356 − 重采样 BA_abl 分布（保守、CI 含 0 结论稳健）；未与主配置 OOF 同索引配对",
+  "dba_ci_note": "Unpaired convention: the frozen main-configuration value 0.6356 − the resampled BA_abl distribution (conservative; the conclusion that the CI contains 0 is robust); not paired by index with the main-configuration out-of-fold predictions",
   "oof_archive": "the out-of-fold predictions of this ablation were verified by bitwise recomputation of the full pipeline"
 }

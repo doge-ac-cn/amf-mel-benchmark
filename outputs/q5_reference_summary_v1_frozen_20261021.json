@@ -8,7 +8,7 @@
   "threshold": 0.5,
   "split_seed": 0,
   "feature_index_sha256": "8a3d1b0962a728a1493f3871cb6bad5c15e03062eb0367493b7e71a1ce188e7c",
-  "pretrain_source": "tf_efficientnetv2_m.in1k（timm 1.0.30 无 efficientnetv2_m 裸名预训练权重；架构同 efficientnetv2_m；注：该检查点原生 384²/0.5 归一化，与本仓 224²/ImageNet 推理口径存在初始化-推理错配，与官方 inference.py 的 224² 用法一致地保留）",
+  "pretrain_source": "tf_efficientnetv2_m.in1k (timm 1.0.30 has no pretrained weights under the bare name efficientnetv2_m; same architecture as efficientnetv2_m; note: this checkpoint is natively 384² with 0.5 normalization, an initialization-inference mismatch with the 224²/ImageNet inference used here, kept as is in line with the 224² usage of the official inference.py)",
   "env_versions": "torch 2.14.1+cu130 / timm 1.0.30",
   "official_weights_sha256": "7101d01a2ffccc54ef600d89fdeadbf07d4a683564707ce4b4c0b9c1dd52e4c5",
   "b1_official_released": {
@@ -36,11 +36,11 @@
         "ba": 0.9230769230769231
       }
     ],
-    "contamination_disclosure": "官方 fold3 权重在 MIDOG 2025 训练集上训练，其训练总体覆盖本仓外折\"测试侧\"裁片（此为 B1 虚高的学理根源；内部折划分未公开不可精确核验），仅作文献参照上限，禁止与嵌套 CV 行同表比显著性（§7.1）",
-    "magnitude_note": "BA 0.919 vs 挑战 pooled 0.908：域内无域移+权重见过本域训练数据，略高合理；不得解读为超越冠军方案"
+    "contamination_disclosure": "The official fold-3 weights were trained on the MIDOG 2025 training set, whose training population covers the test-side crops of the outer folds used here (the reason the B1 value is inflated; the internal fold assignment is not public and cannot be verified exactly). B1 serves only as an upper-bound literature reference and is not to be compared for statistical significance with the nested-CV rows of the same table",
+    "magnitude_note": "BA 0.919 against the challenge pooled value 0.908: no domain shift within the domain and the weights have seen this domain's training data, so a slightly higher value is expected; not to be read as outperforming the challenge winner"
   },
   "b2_same_split": {
-    "recipe": "ImageNet 预训练→本仓外折重训；AdamW lr1e-4 wd1e-4 batch64 ≤30ep patience10 类加权BCE；外层重训=训满内折中位轮数取最终权重（select=last，无测试折选择信号）；预处理=官方 inference.py 逐字（Resize224双线性+ImageNet 归一化，p_atyp=1−sigmoid）",
+    "recipe": "ImageNet pretraining followed by retraining on the outer folds used here; AdamW lr 1e-4 wd 1e-4 batch 64, at most 30 epochs, patience 10, class-weighted BCE; outer retraining = trained for the median inner-fold epoch count, keeping the final weights (select = last; no selection signal from the test fold); preprocessing = official inference.py verbatim (Resize 224 bilinear + ImageNet normalization, p_atyp = 1−sigmoid)",
     "ba_mean": 0.4052645645910384,
     "ba_sd": 0.009351855934242606,
     "per_seed": [

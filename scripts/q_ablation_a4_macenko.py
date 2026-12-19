@@ -169,7 +169,7 @@ res = dict(ablation="A4_macenko_source_fit", ba=ba_src, ci_lo_of_dba_vs_main=flo
            dba_ci_note="非配对口径：常数主配置冻结值 0.6356 − 重采样 BA_abl 分布（保守、CI 含 0 结论稳健）；"
                        "未与主配置 OOF 同索引配对",
            ba_oracle_target_fit=float(ba_orc),
-           oracle_note="oracle=目标域全切片拟合 stain，§7.2 单列上界，不参与任何主张",
+           oracle_note="oracle=目标域全切片拟合 stain，单列上界，不参与任何主张",
            note="Macenko 仅训练切片拟合（每训练切片采样 1 个完整 224² patch）；"
                 "主协议（关）=0.6356；FM=UNI2-h 主配置臂",
            smoke=SMOKE, wall_sec=round(time.time()-t0, 1),

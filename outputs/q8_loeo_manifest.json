@@ -1,8 +1,8 @@
 {
   "tie_excluded_pairs": 344,
-  "definition": "e vs 其余可用专家多数票；2专家行每行2比较对；3专家行他人平票剔除",
-  "kappa_note": "Cohen's κ 按 2×2（AMF/NMF）逐专家×分层计算；ALL 行不定义 κ",
-  "external_anchor": "κ=0.195 为跨文献外部锚点（ §3.1）；本表不与之比较",
+  "definition": "expert e against the majority vote of the other available experts; two-expert rows give two comparison pairs per row; on three-expert rows, a comparison is excluded when the other two experts tie",
+  "kappa_note": "Cohen's κ is computed on the 2×2 table (AMF/NMF) for each expert × stratum; κ is not defined for the ALL row",
+  "external_anchor": "κ = 0.195 is an external anchor taken from the literature; this table is not compared with it",
   "source_csv_sha256": "4fccce2d7cfda65c17650077fa0ee63fea0fe16aca552c8e2dc4dd8e6c89f671",
   "index_sha256": "8a3d1b0962a728a1493f3871cb6bad5c15e03062eb0367493b7e71a1ce188e7c"
 }

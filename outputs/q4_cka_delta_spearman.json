@@ -8,7 +8,7 @@
  "n_perm": 10000,
  "cka_implementation": "covariance-CKA: linear CKA of the domain-centered feature covariance matrices (diagonal removed), used because the domains share no samples",
  "sensitivity_cka_keepdiag_rho": -0.1307131284680971,
- "block_bootstrap": "7 域有放回重采样→取重采样集合内全部域对→Spearman",
- "permutation": "ΔBA 矩阵域标签置换（保持 7×7 结构），双侧 p",
- "s5_statistic": "非对角 BA 的 95%CI 含 0.5 计数（CAM_BA）"
+ "block_bootstrap": "resample the 7 domains with replacement, take all domain pairs inside the resampled set, compute Spearman",
+ "permutation": "ΔBA-matrix domain-label permutation (7×7 structure preserved), two-sided p",
+ "s5_statistic": "count of off-diagonal BA values whose 95% CI contains 0.5 (CAM_BA)"
 }

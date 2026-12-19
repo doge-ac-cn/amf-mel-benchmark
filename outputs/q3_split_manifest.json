@@ -3,7 +3,7 @@
   "outer_splits": 5,
   "inner_splits": 3,
   "splitter": "sklearn StratifiedGroupKFold(shuffle=True, random_state=0), groups=filename, strata=AMF-ratio-bin",
-  "bins": "[-1e-9,0.0,0.2,0.4,1.0] labels [=0,(0,0.2],(0.2,0.4],>0.4] 右闭未舍入",
+  "bins": "[-1e-9,0.0,0.2,0.4,1.0] labels [=0,(0,0.2],(0.2,0.4],>0.4]; right-closed, computed on unrounded ratios",
   "threshold": 0.5,
   "seeds": [
     0,
@@ -15,10 +15,10 @@
   "n_bootstrap": 10000,
   "smoke": false,
   "feature_index_sha256": "8a3d1b0962a728a1493f3871cb6bad5c15e03062eb0367493b7e71a1ce188e7c",
-  "heads": "H1 LR(6C×2cw,max_iter5000,lbfgs) / H2 MLP(按臂维度 1536/2560→{64,256}→2,ReLU,drop{0.1,0.3},AdamW lr{1e-4,3e-4,1e-3},wd1e-4,batch256,≤200ep) / H3 kNN(k{5,15,51},distance) / 常数NMF / RGB6+LR",
-  "mlp_earlystop": "内层选参：早停信号=内层验证折 BA，patience 20；外层重训：恰好训练内折最优轮数中位数轮，取该轮最终权重",
-  "selection": "内层选参逐外折独立执行（无跨折缓存）；LR/kNN 种子确定→每外折选参一次 5 种子复用；MLP 逐种子逐折（种子偏移 seed*100+fold）",
-  "scaling": "StandardScaler 仅训练折拟合",
-  "bootstrap": "切片级重采样 10,000 次，每配置独立 rng 子流 default_rng([0,crc32(fm/head)])，每种子分别算 BA 取均值；注记：Q4 配对 ΔBA 需另起单一共享重采样索引流（§8.2 同一重采样索引），不复用本边际 CI 子流",
+  "heads": "H1 LR(6C×2cw,max_iter5000,lbfgs) / H2 MLP(input dimension per arm 1536/2560→{64,256}→2,ReLU,drop{0.1,0.3},AdamW lr{1e-4,3e-4,1e-3},wd1e-4,batch256,≤200ep) / H3 kNN(k{5,15,51},distance) / constant NMF / RGB6+LR",
+  "mlp_earlystop": "Inner selection: early-stopping signal = BA on the inner validation fold, patience 20; outer retraining: trained for exactly the median of the inner folds' best epoch counts, keeping the weights of that epoch",
+  "selection": "Inner selection is run independently for each outer fold (no cache across folds); LR/kNN are seed-deterministic, so the selection is run once per outer fold and reused for the 5 seeds; MLP is selected per seed and fold (seed offset seed*100+fold)",
+  "scaling": "StandardScaler is fitted on the training folds only",
+  "bootstrap": "Slide-level resampling, 10,000 draws, with an independent rng substream per configuration, default_rng([0,crc32(fm/head)]); BA is computed per seed and averaged. Note: the paired ΔBA of Q4 requires a single shared resampling index stream (the same resampling indices for both arms); the marginal CI substreams here are not reused",
   "main_config_apriori": "UNI2-h + H1"
 }

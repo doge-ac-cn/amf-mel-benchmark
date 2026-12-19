@@ -12,7 +12,7 @@
 #   (3) qualitative error examples: representative misclassified crops from the frozen
 #       uni2h/H1_lr OOF archive (deterministic selection; zero-AMF FPs, high-confidence FNs,
 #       misclassified contested crops) -> supplementary Figure S2.
-# Run from repo root: ~/.venvs/amf-mel/bin/python scripts/q11_robustness.py
+# Run from repo root: python scripts/q11_robustness.py
 import argparse, json, os, zlib
 import numpy as np
 import pandas as pd

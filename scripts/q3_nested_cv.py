@@ -76,7 +76,7 @@ def scaler_fit_transform(Xtr, Xte):
     return sc.transform(Xtr), sc.transform(Xte)
 
 # ---------- 头实现 ----------
-# LR 网格：class_weight=balanced 占先位（网格平局取先位 → 与 §5.2 主协议一致）
+# LR 网格：class_weight=balanced 占先位（网格平局取先位 → 与主协议一致）
 LR_GRID = [dict(C=c, class_weight=cw) for cw in ["balanced", None] for c in
            [1e-4, 1e-3, 1e-2, 1e-1, 1, 10]]
 KNN_GRID = [dict(k=k) for k in [5, 15, 51]]
@@ -321,7 +321,7 @@ manifest = dict(
     mlp_earlystop="内层选参：早停信号=内层验证折 BA，patience 20；外层重训：恰好训练内折最优轮数中位数轮，取该轮最终权重",
     selection="内层选参逐外折独立执行（无跨折缓存）；LR/kNN 种子确定→每外折选参一次 5 种子复用；MLP 逐种子逐折（种子偏移 seed*100+fold）",
     scaling="StandardScaler 仅训练折拟合",
-    bootstrap="切片级重采样 10,000 次，每配置独立 rng 子流 default_rng([0,crc32(fm/head)])，每种子分别算 BA 取均值；注记：Q4 配对 ΔBA 需另起单一共享重采样索引流（§8.2 同一重采样索引），不复用本边际 CI 子流",
+    bootstrap="切片级重采样 10,000 次，每配置独立 rng 子流 default_rng([0,crc32(fm/head)])，每种子分别算 BA 取均值；注记：Q4 配对 ΔBA 需另起单一共享重采样索引流（同一重采样索引），不复用本边际 CI 子流",
     main_config_apriori="UNI2-h + H1",
 )
 json.dump(manifest, open("outputs/q3_split_manifest.json", "w"), indent=2, ensure_ascii=False)

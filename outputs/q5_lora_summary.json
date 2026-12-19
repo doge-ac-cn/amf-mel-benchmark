@@ -2,10 +2,10 @@
  "backbone": "virchow2 (DINOv3 access request denied)",
  "lora_r": 8,
  "target_modules": [
-  "qkv(融合投影,覆盖Q/V/K 全路径——按投影粒度如实记录)"
+  "qkv (fused projection covering the full Q/V/K paths; recorded at projection granularity)"
  ],
  "lora_alpha": 16,
- "lora_alpha_rationale": "spec 未定值；锁定 16=2r 惯例（peft 0.21.2 默认实为 8）",
+ "lora_alpha_rationale": "alpha not fixed by the protocol; 16 = 2r convention (the peft 0.21.2 default is in fact 8)",
  "batch": 16,
  "lr": 0.0001,
  "wd": 0.0001,
@@ -16,11 +16,11 @@
   1,
   2
  ],
- "seed_rule": "torch.manual_seed(seed*100+fold) 于 build_model；打乱 generator 同源",
- "trainable_params_note": "LoRA 适配器+线性头（基座全冻结）",
+ "seed_rule": "torch.manual_seed(seed*100+fold) in build_model; the shuffling generator is seeded from the same value",
+ "trainable_params_note": "LoRA adapters plus the linear head (base model fully frozen)",
  "n_par": 1315842,
  "grad_checkpointing": true,
- "precision": "基座 fp32 + autocast fp16 + GradScaler",
+ "precision": "base weights fp32 + autocast fp16 + GradScaler",
  "peak_vram_gib": 5.75,
  "smoke": false,
  "ba_mean": 0.7369879671492962,

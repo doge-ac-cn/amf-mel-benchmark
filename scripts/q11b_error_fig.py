@@ -2,7 +2,7 @@
 # q11b_error_fig.py — supplementary Figure S2 from the deterministic error picks in
 # outputs/q11_robustness_summary.json (produced by scripts/q11_robustness.py).
 # 3x3 grid: FP on zero-AMF slides, FNs on AMF crops, misclassified contested crops.
-# Run from repo root: ~/.venvs/amf-mel/bin/python scripts/q11b_error_fig.py
+# Run from repo root: python scripts/q11b_error_fig.py
 import json
 import os
 import matplotlib
