@@ -1,0 +1,17 @@
+scope,metric,value
+melanoma,rows_with_1_experts,0
+melanoma,rows_with_2_experts,701
+melanoma,rows_with_3_experts,449
+melanoma,rows_disagree(>=2 distinct labels),172
+melanoma,rows_tie(2 experts 1:1),0
+melanoma,rows_total,1150
+melanoma,expert3_missing,701
+melanoma,majority_vs_strict_majority_mismatch,11
+all_dedup,rows_with_1_experts,0
+all_dedup,rows_with_2_experts,7127
+all_dedup,rows_with_3_experts,4810
+all_dedup,rows_disagree(>=2 distinct labels),1639
+all_dedup,rows_tie(2 experts 1:1),0
+all_dedup,rows_total,11937
+all_dedup,expert3_missing,7127
+all_dedup,majority_vs_strict_majority_mismatch,49

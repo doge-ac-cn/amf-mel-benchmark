@@ -1,0 +1,7 @@
+This repository is licensed under the Creative Commons Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0).
+
+Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+Attribution: Chen J, Zhu H, Lin Q, Li X. Atypical mitotic figure classification in melanoma: in-domain performance and cross-tumor-type transfer with pathology foundation models.
+
+The upstream MIDOG 2025 Atypical Classification Train Set (Zenodo record 15188326) carries the same CC BY-NC 4.0 license. No foundation-model weights, feature matrices, or fine-tuned adapters are redistributed.

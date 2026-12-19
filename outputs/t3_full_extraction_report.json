@@ -1,0 +1,31 @@
+{
+  "n": 11937,
+  "batch": 128,
+  "arms": {
+    "uni2h": {
+      "sec": 277.5,
+      "crop_per_sec": 43.0,
+      "peak_vram_gib": 4.06,
+      "dim": 1536
+    },
+    "virchow2": {
+      "sec": 86.7,
+      "crop_per_sec": 137.6,
+      "peak_vram_gib": 3.78,
+      "dim": 2560
+    }
+  },
+  "melanoma_in_index": {
+    "n": 1150,
+    "amf": 271
+  },
+  "array_sha256": {
+    "uni2h_fp16.npy": "8201bb708bd651e125a1972b08b0ff9fb412637635abb13348670c411a6a0910",
+    "virchow2_fp16.npy": "cadd6dd4442f5406ee6723029f1ae2d483f78b6f9d36d19bfa662b11660d7b5c",
+    "source_csv": "4fccce2d7cfda65c17650077fa0ee63fea0fe16aca552c8e2dc4dd8e6c89f671"
+  },
+  "file_sha256": {
+    "uni2h_fp16.npy": "8086bdfd0f4e2aef17349ff23654e83933873b38340600b12243ea75a6eb5be7",
+    "virchow2_fp16.npy": "708ecc49040935dda80f8b28ba9ec5ea2facaf4d34bf52e5878674d0bc4403c0"
+  }
+}

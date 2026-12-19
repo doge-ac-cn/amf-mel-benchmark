@@ -1,0 +1,28 @@
+{
+  "smoke": false,
+  "tiers": [
+    0.5,
+    0.7,
+    0.8,
+    0.9
+  ],
+  "n_boot": 10000,
+  "n_boot_t2a": 2000,
+  "threshold_rule": "t_k = max{t : Sens(内层合并验证, p≥t) ≥ s}（每外折仅用内层验证预测）",
+  "regression_assertion": {
+    "outer_pred_maxdiff_vs_archive": {
+      "observed": 1.1102230246251565e-16,
+      "tolerance": 1e-12
+    },
+    "decisions_050_identical": true,
+    "ba": 0.6355742226364243,
+    "auroc": 0.6935926014550248,
+    "sens": 0.5202952029520295,
+    "spec": 0.7508532423208191,
+    "passed": true
+  },
+  "dtype_chain_note": "特征 fp16 存储→float32 计算→sklearn 概率 float64；1.11e-16 为 fp16→float32 cast 链路下的 ULP 级复现残差（float64 全程路径差异更大但决策与指标不变）",
+  "red_lines": "主标签=官方 majority；描述性报告不与 0.5 比显著性；不作临床可用表述",
+  "index_sha256": "8a3d1b0962a728a1493f3871cb6bad5c15e03062eb0367493b7e71a1ce188e7c",
+  "wall_sec": 217.1
+}

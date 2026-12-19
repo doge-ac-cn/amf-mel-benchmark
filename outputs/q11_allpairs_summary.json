@@ -1,0 +1,702 @@
+{
+ "per_pair": [
+  {
+   "C": 0.01,
+   "source": "canine lung cancer",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.5199,
+   "ba_diag": 0.5649,
+   "dba": 0.045
+  },
+  {
+   "C": 0.01,
+   "source": "canine lung cancer",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.5636,
+   "ba_diag": 0.626,
+   "dba": 0.0624
+  },
+  {
+   "C": 0.01,
+   "source": "canine lung cancer",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.5608,
+   "ba_diag": 0.5802,
+   "dba": 0.0195
+  },
+  {
+   "C": 0.01,
+   "source": "canine lung cancer",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.5597,
+   "ba_diag": 0.5569,
+   "dba": -0.0027
+  },
+  {
+   "C": 0.01,
+   "source": "canine lung cancer",
+   "target": "human melanoma",
+   "ba_transfer": 0.5878,
+   "ba_diag": 0.6494,
+   "dba": 0.0616
+  },
+  {
+   "C": 0.01,
+   "source": "canine lung cancer",
+   "target": "human breast cancer",
+   "ba_transfer": 0.5818,
+   "ba_diag": 0.6313,
+   "dba": 0.0495
+  },
+  {
+   "C": 0.01,
+   "source": "canine lymphoma",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.578,
+   "ba_diag": 0.6307,
+   "dba": 0.0527
+  },
+  {
+   "C": 0.01,
+   "source": "canine lymphoma",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.5543,
+   "ba_diag": 0.626,
+   "dba": 0.0717
+  },
+  {
+   "C": 0.01,
+   "source": "canine lymphoma",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.6033,
+   "ba_diag": 0.5802,
+   "dba": -0.0231
+  },
+  {
+   "C": 0.01,
+   "source": "canine lymphoma",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.5703,
+   "ba_diag": 0.5569,
+   "dba": -0.0134
+  },
+  {
+   "C": 0.01,
+   "source": "canine lymphoma",
+   "target": "human melanoma",
+   "ba_transfer": 0.5647,
+   "ba_diag": 0.6494,
+   "dba": 0.0847
+  },
+  {
+   "C": 0.01,
+   "source": "canine lymphoma",
+   "target": "human breast cancer",
+   "ba_transfer": 0.5761,
+   "ba_diag": 0.6313,
+   "dba": 0.0552
+  },
+  {
+   "C": 0.01,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.5613,
+   "ba_diag": 0.6307,
+   "dba": 0.0694
+  },
+  {
+   "C": 0.01,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.5685,
+   "ba_diag": 0.5649,
+   "dba": -0.0036
+  },
+  {
+   "C": 0.01,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.534,
+   "ba_diag": 0.5802,
+   "dba": 0.0463
+  },
+  {
+   "C": 0.01,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.5586,
+   "ba_diag": 0.5569,
+   "dba": -0.0017
+  },
+  {
+   "C": 0.01,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "human melanoma",
+   "ba_transfer": 0.532,
+   "ba_diag": 0.6494,
+   "dba": 0.1174
+  },
+  {
+   "C": 0.01,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "human breast cancer",
+   "ba_transfer": 0.6089,
+   "ba_diag": 0.6313,
+   "dba": 0.0224
+  },
+  {
+   "C": 0.01,
+   "source": "human neuroendocrine tumor",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.6021,
+   "ba_diag": 0.6307,
+   "dba": 0.0286
+  },
+  {
+   "C": 0.01,
+   "source": "human neuroendocrine tumor",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.5467,
+   "ba_diag": 0.5649,
+   "dba": 0.0181
+  },
+  {
+   "C": 0.01,
+   "source": "human neuroendocrine tumor",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.5241,
+   "ba_diag": 0.626,
+   "dba": 0.1019
+  },
+  {
+   "C": 0.01,
+   "source": "human neuroendocrine tumor",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.5663,
+   "ba_diag": 0.5569,
+   "dba": -0.0093
+  },
+  {
+   "C": 0.01,
+   "source": "human neuroendocrine tumor",
+   "target": "human melanoma",
+   "ba_transfer": 0.568,
+   "ba_diag": 0.6494,
+   "dba": 0.0814
+  },
+  {
+   "C": 0.01,
+   "source": "human neuroendocrine tumor",
+   "target": "human breast cancer",
+   "ba_transfer": 0.5607,
+   "ba_diag": 0.6313,
+   "dba": 0.0706
+  },
+  {
+   "C": 0.01,
+   "source": "canine soft tissue sarcoma",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.5694,
+   "ba_diag": 0.6307,
+   "dba": 0.0613
+  },
+  {
+   "C": 0.01,
+   "source": "canine soft tissue sarcoma",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.5386,
+   "ba_diag": 0.5649,
+   "dba": 0.0262
+  },
+  {
+   "C": 0.01,
+   "source": "canine soft tissue sarcoma",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.6204,
+   "ba_diag": 0.626,
+   "dba": 0.0056
+  },
+  {
+   "C": 0.01,
+   "source": "canine soft tissue sarcoma",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.5884,
+   "ba_diag": 0.5802,
+   "dba": -0.0081
+  },
+  {
+   "C": 0.01,
+   "source": "canine soft tissue sarcoma",
+   "target": "human melanoma",
+   "ba_transfer": 0.5804,
+   "ba_diag": 0.6494,
+   "dba": 0.069
+  },
+  {
+   "C": 0.01,
+   "source": "canine soft tissue sarcoma",
+   "target": "human breast cancer",
+   "ba_transfer": 0.598,
+   "ba_diag": 0.6313,
+   "dba": 0.0333
+  },
+  {
+   "C": 0.01,
+   "source": "human melanoma",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.5755,
+   "ba_diag": 0.6307,
+   "dba": 0.0551
+  },
+  {
+   "C": 0.01,
+   "source": "human melanoma",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.5805,
+   "ba_diag": 0.5649,
+   "dba": -0.0156
+  },
+  {
+   "C": 0.01,
+   "source": "human melanoma",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.5662,
+   "ba_diag": 0.626,
+   "dba": 0.0598
+  },
+  {
+   "C": 0.01,
+   "source": "human melanoma",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.6128,
+   "ba_diag": 0.5802,
+   "dba": -0.0325
+  },
+  {
+   "C": 0.01,
+   "source": "human melanoma",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.5955,
+   "ba_diag": 0.5569,
+   "dba": -0.0385
+  },
+  {
+   "C": 0.01,
+   "source": "human melanoma",
+   "target": "human breast cancer",
+   "ba_transfer": 0.6162,
+   "ba_diag": 0.6313,
+   "dba": 0.0151
+  },
+  {
+   "C": 0.01,
+   "source": "human breast cancer",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.574,
+   "ba_diag": 0.6307,
+   "dba": 0.0567
+  },
+  {
+   "C": 0.01,
+   "source": "human breast cancer",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.5586,
+   "ba_diag": 0.5649,
+   "dba": 0.0062
+  },
+  {
+   "C": 0.01,
+   "source": "human breast cancer",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.5675,
+   "ba_diag": 0.626,
+   "dba": 0.0585
+  },
+  {
+   "C": 0.01,
+   "source": "human breast cancer",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.6043,
+   "ba_diag": 0.5802,
+   "dba": -0.024
+  },
+  {
+   "C": 0.01,
+   "source": "human breast cancer",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.5572,
+   "ba_diag": 0.5569,
+   "dba": -0.0003
+  },
+  {
+   "C": 0.01,
+   "source": "human breast cancer",
+   "target": "human melanoma",
+   "ba_transfer": 0.612,
+   "ba_diag": 0.6494,
+   "dba": 0.0373
+  },
+  {
+   "C": 1.0,
+   "source": "canine lung cancer",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.513,
+   "ba_diag": 0.5605,
+   "dba": 0.0475
+  },
+  {
+   "C": 1.0,
+   "source": "canine lung cancer",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.5772,
+   "ba_diag": 0.6062,
+   "dba": 0.0291
+  },
+  {
+   "C": 1.0,
+   "source": "canine lung cancer",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.5508,
+   "ba_diag": 0.5693,
+   "dba": 0.0185
+  },
+  {
+   "C": 1.0,
+   "source": "canine lung cancer",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.5365,
+   "ba_diag": 0.542,
+   "dba": 0.0056
+  },
+  {
+   "C": 1.0,
+   "source": "canine lung cancer",
+   "target": "human melanoma",
+   "ba_transfer": 0.5755,
+   "ba_diag": 0.6426,
+   "dba": 0.0671
+  },
+  {
+   "C": 1.0,
+   "source": "canine lung cancer",
+   "target": "human breast cancer",
+   "ba_transfer": 0.5669,
+   "ba_diag": 0.6084,
+   "dba": 0.0415
+  },
+  {
+   "C": 1.0,
+   "source": "canine lymphoma",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.5272,
+   "ba_diag": 0.5977,
+   "dba": 0.0705
+  },
+  {
+   "C": 1.0,
+   "source": "canine lymphoma",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.5227,
+   "ba_diag": 0.6062,
+   "dba": 0.0836
+  },
+  {
+   "C": 1.0,
+   "source": "canine lymphoma",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.5354,
+   "ba_diag": 0.5693,
+   "dba": 0.034
+  },
+  {
+   "C": 1.0,
+   "source": "canine lymphoma",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.5672,
+   "ba_diag": 0.542,
+   "dba": -0.0252
+  },
+  {
+   "C": 1.0,
+   "source": "canine lymphoma",
+   "target": "human melanoma",
+   "ba_transfer": 0.5603,
+   "ba_diag": 0.6426,
+   "dba": 0.0823
+  },
+  {
+   "C": 1.0,
+   "source": "canine lymphoma",
+   "target": "human breast cancer",
+   "ba_transfer": 0.5378,
+   "ba_diag": 0.6084,
+   "dba": 0.0706
+  },
+  {
+   "C": 1.0,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.5173,
+   "ba_diag": 0.5977,
+   "dba": 0.0803
+  },
+  {
+   "C": 1.0,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.5405,
+   "ba_diag": 0.5605,
+   "dba": 0.02
+  },
+  {
+   "C": 1.0,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.519,
+   "ba_diag": 0.5693,
+   "dba": 0.0503
+  },
+  {
+   "C": 1.0,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.52,
+   "ba_diag": 0.542,
+   "dba": 0.022
+  },
+  {
+   "C": 1.0,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "human melanoma",
+   "ba_transfer": 0.5068,
+   "ba_diag": 0.6426,
+   "dba": 0.1358
+  },
+  {
+   "C": 1.0,
+   "source": "canine cutaneous mast cell tumor",
+   "target": "human breast cancer",
+   "ba_transfer": 0.557,
+   "ba_diag": 0.6084,
+   "dba": 0.0514
+  },
+  {
+   "C": 1.0,
+   "source": "human neuroendocrine tumor",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.5883,
+   "ba_diag": 0.5977,
+   "dba": 0.0093
+  },
+  {
+   "C": 1.0,
+   "source": "human neuroendocrine tumor",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.5465,
+   "ba_diag": 0.5605,
+   "dba": 0.014
+  },
+  {
+   "C": 1.0,
+   "source": "human neuroendocrine tumor",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.513,
+   "ba_diag": 0.6062,
+   "dba": 0.0933
+  },
+  {
+   "C": 1.0,
+   "source": "human neuroendocrine tumor",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.5633,
+   "ba_diag": 0.542,
+   "dba": -0.0213
+  },
+  {
+   "C": 1.0,
+   "source": "human neuroendocrine tumor",
+   "target": "human melanoma",
+   "ba_transfer": 0.5643,
+   "ba_diag": 0.6426,
+   "dba": 0.0783
+  },
+  {
+   "C": 1.0,
+   "source": "human neuroendocrine tumor",
+   "target": "human breast cancer",
+   "ba_transfer": 0.5545,
+   "ba_diag": 0.6084,
+   "dba": 0.054
+  },
+  {
+   "C": 1.0,
+   "source": "canine soft tissue sarcoma",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.5758,
+   "ba_diag": 0.5977,
+   "dba": 0.0218
+  },
+  {
+   "C": 1.0,
+   "source": "canine soft tissue sarcoma",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.5234,
+   "ba_diag": 0.5605,
+   "dba": 0.0371
+  },
+  {
+   "C": 1.0,
+   "source": "canine soft tissue sarcoma",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.5992,
+   "ba_diag": 0.6062,
+   "dba": 0.0071
+  },
+  {
+   "C": 1.0,
+   "source": "canine soft tissue sarcoma",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.5748,
+   "ba_diag": 0.5693,
+   "dba": -0.0054
+  },
+  {
+   "C": 1.0,
+   "source": "canine soft tissue sarcoma",
+   "target": "human melanoma",
+   "ba_transfer": 0.5368,
+   "ba_diag": 0.6426,
+   "dba": 0.1057
+  },
+  {
+   "C": 1.0,
+   "source": "canine soft tissue sarcoma",
+   "target": "human breast cancer",
+   "ba_transfer": 0.5832,
+   "ba_diag": 0.6084,
+   "dba": 0.0252
+  },
+  {
+   "C": 1.0,
+   "source": "human melanoma",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.5534,
+   "ba_diag": 0.5977,
+   "dba": 0.0443
+  },
+  {
+   "C": 1.0,
+   "source": "human melanoma",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.5811,
+   "ba_diag": 0.5605,
+   "dba": -0.0206
+  },
+  {
+   "C": 1.0,
+   "source": "human melanoma",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.5304,
+   "ba_diag": 0.6062,
+   "dba": 0.0759
+  },
+  {
+   "C": 1.0,
+   "source": "human melanoma",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.6255,
+   "ba_diag": 0.5693,
+   "dba": -0.0561
+  },
+  {
+   "C": 1.0,
+   "source": "human melanoma",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.569,
+   "ba_diag": 0.542,
+   "dba": -0.027
+  },
+  {
+   "C": 1.0,
+   "source": "human melanoma",
+   "target": "human breast cancer",
+   "ba_transfer": 0.5775,
+   "ba_diag": 0.6084,
+   "dba": 0.0309
+  },
+  {
+   "C": 1.0,
+   "source": "human breast cancer",
+   "target": "canine lung cancer",
+   "ba_transfer": 0.5311,
+   "ba_diag": 0.5977,
+   "dba": 0.0666
+  },
+  {
+   "C": 1.0,
+   "source": "human breast cancer",
+   "target": "canine lymphoma",
+   "ba_transfer": 0.5382,
+   "ba_diag": 0.5605,
+   "dba": 0.0223
+  },
+  {
+   "C": 1.0,
+   "source": "human breast cancer",
+   "target": "canine cutaneous mast cell tumor",
+   "ba_transfer": 0.5722,
+   "ba_diag": 0.6062,
+   "dba": 0.034
+  },
+  {
+   "C": 1.0,
+   "source": "human breast cancer",
+   "target": "human neuroendocrine tumor",
+   "ba_transfer": 0.6175,
+   "ba_diag": 0.5693,
+   "dba": -0.0481
+  },
+  {
+   "C": 1.0,
+   "source": "human breast cancer",
+   "target": "canine soft tissue sarcoma",
+   "ba_transfer": 0.5597,
+   "ba_diag": 0.542,
+   "dba": -0.0176
+  },
+  {
+   "C": 1.0,
+   "source": "human breast cancer",
+   "target": "human melanoma",
+   "ba_transfer": 0.578,
+   "ba_diag": 0.6426,
+   "dba": 0.0646
+  }
+ ],
+ "by_C": {
+  "0.01": {
+   "n_sig_note": "point estimates only; paired CIs were computed for the six melanoma-targeted pairs in q11_robustness.py",
+   "dba_median": 0.0353,
+   "dba_min": -0.0385,
+   "dba_max": 0.1174,
+   "dba_q75": 0.0609
+  },
+  "1.0": {
+   "n_sig_note": "point estimates only; paired CIs were computed for the six melanoma-targeted pairs in q11_robustness.py",
+   "dba_median": 0.034,
+   "dba_min": -0.0561,
+   "dba_max": 0.1358,
+   "dba_q75": 0.067
+  }
+ },
+ "melanoma_column": {
+  "0.01": {
+   "dba_min": 0.0373,
+   "dba_max": 0.1174
+  },
+  "1.0": {
+   "dba_min": 0.0646,
+   "dba_max": 0.1358
+  }
+ }
+}

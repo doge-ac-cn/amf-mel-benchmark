@@ -1,0 +1,50 @@
+image_id,filename,Tumor,expert1,expert2,expert3,majority,strict_majority_recount
+10089.png,248.tiff,canine lymphoma,NMF,NMF,AMF,AMF,NMF
+10119.png,248.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10270.png,259.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10362.png,263.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10373.png,263.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10412.png,278.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10469.png,279.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10482.png,288.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10483.png,288.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10521.png,288.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10576.png,288.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10580.png,288.tiff,canine lymphoma,NMF,AMF,NMF,AMF,NMF
+10612.png,288.tiff,canine lymphoma,NMF,AMF,NMF,AMF,NMF
+10632.png,288.tiff,canine lymphoma,NMF,AMF,NMF,AMF,NMF
+10640.png,288.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10673.png,288.tiff,canine lymphoma,AMF,NMF,NMF,AMF,NMF
+10678.png,290.tiff,canine lymphoma,AMF,AMF,NMF,NMF,AMF
+10716.png,290.tiff,canine lymphoma,AMF,NMF,AMF,NMF,AMF
+10806.png,290.tiff,canine lymphoma,NMF,AMF,NMF,AMF,NMF
+10990.png,296.tiff,canine lymphoma,NMF,AMF,AMF,NMF,AMF
+11007.png,304.tiff,canine cutaneous mast cell tumor,NMF,NMF,AMF,AMF,NMF
+11156.png,307.tiff,canine cutaneous mast cell tumor,AMF,AMF,NMF,NMF,AMF
+11164.png,307.tiff,canine cutaneous mast cell tumor,AMF,AMF,NMF,NMF,AMF
+11187.png,328.tiff,canine cutaneous mast cell tumor,AMF,AMF,NMF,NMF,AMF
+11231.png,328.tiff,canine cutaneous mast cell tumor,AMF,NMF,AMF,NMF,AMF
+11300.png,328.tiff,canine cutaneous mast cell tumor,AMF,NMF,AMF,NMF,AMF
+11317.png,331.tiff,canine cutaneous mast cell tumor,NMF,AMF,AMF,NMF,AMF
+11333.png,331.tiff,canine cutaneous mast cell tumor,AMF,NMF,AMF,NMF,AMF
+11402.png,356.tiff,human neuroendocrine tumor,AMF,AMF,NMF,NMF,AMF
+11422.png,374.tiff,human neuroendocrine tumor,NMF,AMF,AMF,NMF,AMF
+11435.png,394.tiff,human neuroendocrine tumor,AMF,AMF,NMF,NMF,AMF
+11463.png,403.tiff,human neuroendocrine tumor,NMF,AMF,AMF,NMF,AMF
+11472.png,403.tiff,human neuroendocrine tumor,NMF,AMF,NMF,AMF,NMF
+11489.png,403.tiff,human neuroendocrine tumor,AMF,AMF,NMF,NMF,AMF
+11493.png,405.tiff,canine soft tissue sarcoma,AMF,NMF,NMF,AMF,NMF
+11510.png,417.tiff,canine soft tissue sarcoma,AMF,AMF,NMF,NMF,AMF
+11534.png,462.tiff,canine soft tissue sarcoma,AMF,AMF,NMF,NMF,AMF
+11575.png,492.tiff,canine soft tissue sarcoma,NMF,AMF,AMF,NMF,AMF
+11603.png,523.tiff,human melanoma,NMF,AMF,AMF,NMF,AMF
+11612.png,523.tiff,human melanoma,AMF,AMF,NMF,NMF,AMF
+11627.png,525.tiff,human melanoma,AMF,AMF,NMF,NMF,AMF
+11652.png,526.tiff,human melanoma,AMF,AMF,NMF,NMF,AMF
+11656.png,526.tiff,human melanoma,AMF,AMF,NMF,NMF,AMF
+11667.png,526.tiff,human melanoma,AMF,AMF,NMF,NMF,AMF
+11682.png,526.tiff,human melanoma,NMF,AMF,NMF,AMF,NMF
+11726.png,535.tiff,human melanoma,NMF,AMF,NMF,AMF,NMF
+11773.png,535.tiff,human melanoma,NMF,AMF,AMF,NMF,AMF
+11825.png,535.tiff,human melanoma,NMF,AMF,NMF,AMF,NMF
+11910.png,544.tiff,human melanoma,NMF,NMF,AMF,AMF,NMF

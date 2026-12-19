@@ -1,0 +1,30 @@
+{
+ "_meta": {
+  "purpose": "Backbone weights: SHA-256 fingerprints, licenses, and loading recipes. Weights are gated downloads and are never redistributed.",
+  "updated": "2026-10-21"
+ },
+ "uni2h": {
+  "repo": "MahmoodLab/UNI2-h",
+  "role": "Primary configuration (frozen-feature arm)",
+  "bytes": 2725669217,
+  "sha256": "6e077eda234bebc595868d918d3458d9dd32a050199b0ff04443b2f46a0a3b1e",
+  "verified_date": "2026-10-21",
+  "embedding_dim": 1536,
+  "load_note": "Loading recipe verified against the official model card (timm 1.0.30): create_model('vit_huge_patch14_224', img_size=224, patch_size=14, depth=24, num_heads=24, init_values=1e-5, embed_dim=1536, mlp_ratio=2.66667*2, reg_tokens=8, class_token=True, no_embed_class=True, mlp_layer=SwiGLUPacked, act_layer=SiLU, dynamic_img_size=True, num_classes=0) + load_state_dict(pytorch_model.bin, strict=True). depth=24/num_heads=24 confirmed by checkpoint key census and the official model card. Output: CLS token, 1536-d.",
+  "license": "CC-BY-NC-ND-4.0 (works using UNI must also credit ViT and DINOv2; cite Chen et al., Nat Med 2024, 10.1038/s41591-024-02857-3)",
+  "distribution": "weights and embeddings are not redistributed"
+ },
+ "virchow2": {
+  "repo": "paige-ai/Virchow2",
+  "role": "Comparison arm (frozen features); LoRA arm backbone",
+  "bytes": 2525001112,
+  "sha256": "8d6cea947eb2418c3b0dff48cfb9b238e47744ab0dfca21b2b0637b140769b4b",
+  "embedding_dim": 2560,
+  "load_note": "timm 1.0.30: create_model('swin_v2_cr_huge_224', ...) with SwiGLUPacked MLP and SiLU; output = concat(cls, mean-patch), 2560-d.",
+  "license": "CC-BY-NC-ND-4.0",
+  "distribution": "weights and embeddings are not redistributed"
+ },
+ "dinov3": {
+  "status": "access request denied; Virchow2 used as the LoRA backbone instead"
+ }
+}

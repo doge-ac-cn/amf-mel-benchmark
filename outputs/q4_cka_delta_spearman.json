@@ -1,0 +1,14 @@
+{
+ "rho": -0.1067217698700224,
+ "ci_lo": -0.4895104895104896,
+ "ci_hi": 0.41958041958041964,
+ "perm_p": 0.554,
+ "n_pairs": 42,
+ "n_boot": 10000,
+ "n_perm": 10000,
+ "cka_implementation": "covariance-CKA: linear CKA of the domain-centered feature covariance matrices (diagonal removed), used because the domains share no samples",
+ "sensitivity_cka_keepdiag_rho": -0.1307131284680971,
+ "block_bootstrap": "7 域有放回重采样→取重采样集合内全部域对→Spearman",
+ "permutation": "ΔBA 矩阵域标签置换（保持 7×7 结构），双侧 p",
+ "s5_statistic": "非对角 BA 的 95%CI 含 0.5 计数（CAM_BA）"
+}

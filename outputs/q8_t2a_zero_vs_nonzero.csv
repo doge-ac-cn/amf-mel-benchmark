@@ -1,0 +1,3 @@
+stratum,n_rows,n_slides,ba,ci_lo,ci_hi,sens,spec,degenerate_ba,n_amf,note
+zero_amf_slides,32,10,0.8125,0.6,0.9534883720930232,,0.8125,True,0,"描述性分层（A10 同语义，2,000 次切片级 bootstrap，无配对检验）；注意：该层 y_true 单类，BA 退化为该层特异度本身（BA=spec，假旗标率 1−spec），解读以特异度为准"
+nonzero_amf_slides,1118,35,0.6344097030108435,0.5891957245377338,0.6763106954832717,0.5202952029520295,0.7485242030696576,False,271,"描述性分层（A10 同语义，2,000 次切片级 bootstrap，无配对检验）"

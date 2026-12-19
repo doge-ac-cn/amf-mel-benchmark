@@ -1,0 +1,9 @@
+tumor,n_mf_raw,n_amf_raw,n_nmf_raw,amf_pct_raw,n_mf_dedup,n_amf_dedup
+canine lymphoma,3959,317,3642,8.0,3959,317
+canine cutaneous mast cell tumor,2327,351,1976,15.1,2327,351
+human breast cancer,1723,404,1319,23.4,1721,404
+canine soft tissue sarcoma,1286,210,1076,16.3,1286,210
+canine lung cancer,855,110,745,12.9,855,110
+human neuroendocrine tumor,639,85,554,13.3,639,85
+human melanoma,1150,271,879,23.6,1150,271
+TOTAL,11939,1748,10191,14.6,11937,1748

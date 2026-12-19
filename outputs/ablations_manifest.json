@@ -1,0 +1,9 @@
+{
+ "smoke": false,
+ "threshold": 0.5,
+ "split_seed": 0,
+ "n_boot": 2000,
+ "main_ba_frozen": 0.6355742226364243,
+ "feature_index_sha256": "8a3d1b0962a728a1493f3871cb6bad5c15e03062eb0367493b7e71a1ce188e7c",
+ "note": "v2 re-run with the grid passed explicitly; A4 see ablation_a4_macenko.json"
+}

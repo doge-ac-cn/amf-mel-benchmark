@@ -1,0 +1,8 @@
+stratum,expert,n_evaluable,agreement,kappa
+2experts,expert1,701,1.0,1.0
+2experts,expert2,701,1.0,1.0
+2experts,ALL,1402,1.0,
+3experts,expert1,333,0.831832,0.504069
+3experts,expert2,373,0.742627,0.345925
+3experts,expert3,297,0.93266,0.773732
+3experts,ALL,1003,0.828514,

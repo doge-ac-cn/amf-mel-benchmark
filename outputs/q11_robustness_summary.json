@@ -1,0 +1,410 @@
+{
+ "split_seeds": {
+  "per_seed": [
+   {
+    "split_seed": 0,
+    "ba": 0.6356,
+    "ci_lo": 0.59,
+    "ci_hi": 0.676
+   },
+   {
+    "split_seed": 1,
+    "ba": 0.6457,
+    "ci_lo": 0.599,
+    "ci_hi": 0.683
+   },
+   {
+    "split_seed": 2,
+    "ba": 0.6397,
+    "ci_lo": 0.592,
+    "ci_hi": 0.681
+   },
+   {
+    "split_seed": 3,
+    "ba": 0.6499,
+    "ci_lo": 0.603,
+    "ci_hi": 0.687
+   },
+   {
+    "split_seed": 4,
+    "ba": 0.64,
+    "ci_lo": 0.594,
+    "ci_hi": 0.68
+   }
+  ],
+  "mean": 0.6422,
+  "sd": 0.0056,
+  "min": 0.6356,
+  "max": 0.6499,
+  "note": "inner-fold axis fixed at random_state=0; only the outer split varies"
+ },
+ "c_sensitivity": {
+  "pairs": [
+   {
+    "C": 0.001,
+    "source": "canine lung cancer",
+    "ba_transfer": 0.6166,
+    "ba_diag": 0.6409,
+    "dba": 0.0243,
+    "ci_lo": -0.045,
+    "ci_hi": 0.091,
+    "auroc_transfer": 0.674,
+    "auroc_diag": 0.708,
+    "sig_loss": false
+   },
+   {
+    "C": 0.001,
+    "source": "canine lymphoma",
+    "ba_transfer": 0.5965,
+    "ba_diag": 0.6409,
+    "dba": 0.0444,
+    "ci_lo": -0.016,
+    "ci_hi": 0.097,
+    "auroc_transfer": 0.629,
+    "auroc_diag": 0.708,
+    "sig_loss": false
+   },
+   {
+    "C": 0.001,
+    "source": "canine cutaneous mast cell tumor",
+    "ba_transfer": 0.5829,
+    "ba_diag": 0.6409,
+    "dba": 0.058,
+    "ci_lo": -0.008,
+    "ci_hi": 0.116,
+    "auroc_transfer": 0.679,
+    "auroc_diag": 0.708,
+    "sig_loss": false
+   },
+   {
+    "C": 0.001,
+    "source": "human neuroendocrine tumor",
+    "ba_transfer": 0.589,
+    "ba_diag": 0.6409,
+    "dba": 0.0519,
+    "ci_lo": -0.022,
+    "ci_hi": 0.115,
+    "auroc_transfer": 0.639,
+    "auroc_diag": 0.708,
+    "sig_loss": false
+   },
+   {
+    "C": 0.001,
+    "source": "canine soft tissue sarcoma",
+    "ba_transfer": 0.595,
+    "ba_diag": 0.6409,
+    "dba": 0.0459,
+    "ci_lo": -0.015,
+    "ci_hi": 0.108,
+    "auroc_transfer": 0.662,
+    "auroc_diag": 0.708,
+    "sig_loss": false
+   },
+   {
+    "C": 0.001,
+    "source": "human breast cancer",
+    "ba_transfer": 0.6374,
+    "ba_diag": 0.6409,
+    "dba": 0.0035,
+    "ci_lo": -0.043,
+    "ci_hi": 0.059,
+    "auroc_transfer": 0.711,
+    "auroc_diag": 0.708,
+    "sig_loss": false
+   },
+   {
+    "C": 0.01,
+    "source": "canine lung cancer",
+    "ba_transfer": 0.5878,
+    "ba_diag": 0.6494,
+    "dba": 0.0616,
+    "ci_lo": 0.004,
+    "ci_hi": 0.121,
+    "auroc_transfer": 0.649,
+    "auroc_diag": 0.71,
+    "sig_loss": true
+   },
+   {
+    "C": 0.01,
+    "source": "canine lymphoma",
+    "ba_transfer": 0.5647,
+    "ba_diag": 0.6494,
+    "dba": 0.0847,
+    "ci_lo": 0.024,
+    "ci_hi": 0.132,
+    "auroc_transfer": 0.616,
+    "auroc_diag": 0.71,
+    "sig_loss": true
+   },
+   {
+    "C": 0.01,
+    "source": "canine cutaneous mast cell tumor",
+    "ba_transfer": 0.532,
+    "ba_diag": 0.6494,
+    "dba": 0.1174,
+    "ci_lo": 0.069,
+    "ci_hi": 0.168,
+    "auroc_transfer": 0.633,
+    "auroc_diag": 0.71,
+    "sig_loss": true
+   },
+   {
+    "C": 0.01,
+    "source": "human neuroendocrine tumor",
+    "ba_transfer": 0.568,
+    "ba_diag": 0.6494,
+    "dba": 0.0814,
+    "ci_lo": 0.01,
+    "ci_hi": 0.147,
+    "auroc_transfer": 0.634,
+    "auroc_diag": 0.71,
+    "sig_loss": true
+   },
+   {
+    "C": 0.01,
+    "source": "canine soft tissue sarcoma",
+    "ba_transfer": 0.5804,
+    "ba_diag": 0.6494,
+    "dba": 0.069,
+    "ci_lo": 0.004,
+    "ci_hi": 0.134,
+    "auroc_transfer": 0.658,
+    "auroc_diag": 0.71,
+    "sig_loss": true
+   },
+   {
+    "C": 0.01,
+    "source": "human breast cancer",
+    "ba_transfer": 0.612,
+    "ba_diag": 0.6494,
+    "dba": 0.0373,
+    "ci_lo": -0.02,
+    "ci_hi": 0.093,
+    "auroc_transfer": 0.682,
+    "auroc_diag": 0.71,
+    "sig_loss": false
+   },
+   {
+    "C": 1.0,
+    "source": "canine lung cancer",
+    "ba_transfer": 0.5755,
+    "ba_diag": 0.6426,
+    "dba": 0.0671,
+    "ci_lo": 0.01,
+    "ci_hi": 0.119,
+    "auroc_transfer": 0.619,
+    "auroc_diag": 0.7,
+    "sig_loss": true
+   },
+   {
+    "C": 1.0,
+    "source": "canine lymphoma",
+    "ba_transfer": 0.5603,
+    "ba_diag": 0.6426,
+    "dba": 0.0823,
+    "ci_lo": 0.034,
+    "ci_hi": 0.123,
+    "auroc_transfer": 0.602,
+    "auroc_diag": 0.7,
+    "sig_loss": true
+   },
+   {
+    "C": 1.0,
+    "source": "canine cutaneous mast cell tumor",
+    "ba_transfer": 0.5068,
+    "ba_diag": 0.6426,
+    "dba": 0.1358,
+    "ci_lo": 0.101,
+    "ci_hi": 0.166,
+    "auroc_transfer": 0.604,
+    "auroc_diag": 0.7,
+    "sig_loss": true
+   },
+   {
+    "C": 1.0,
+    "source": "human neuroendocrine tumor",
+    "ba_transfer": 0.5643,
+    "ba_diag": 0.6426,
+    "dba": 0.0783,
+    "ci_lo": 0.014,
+    "ci_hi": 0.135,
+    "auroc_transfer": 0.623,
+    "auroc_diag": 0.7,
+    "sig_loss": true
+   },
+   {
+    "C": 1.0,
+    "source": "canine soft tissue sarcoma",
+    "ba_transfer": 0.5368,
+    "ba_diag": 0.6426,
+    "dba": 0.1057,
+    "ci_lo": 0.057,
+    "ci_hi": 0.15,
+    "auroc_transfer": 0.621,
+    "auroc_diag": 0.7,
+    "sig_loss": true
+   },
+   {
+    "C": 1.0,
+    "source": "human breast cancer",
+    "ba_transfer": 0.578,
+    "ba_diag": 0.6426,
+    "dba": 0.0646,
+    "ci_lo": -0.0,
+    "ci_hi": 0.117,
+    "auroc_transfer": 0.619,
+    "auroc_diag": 0.7,
+    "sig_loss": false
+   }
+  ],
+  "conclusion_by_C": {
+   "0.001": {
+    "n_sig_loss": 0,
+    "dba_min": 0.0035,
+    "dba_max": 0.058
+   },
+   "0.01": {
+    "n_sig_loss": 5,
+    "dba_min": 0.0373,
+    "dba_max": 0.1174
+   },
+   "1.0": {
+    "n_sig_loss": 5,
+    "dba_min": 0.0646,
+    "dba_max": 0.1358
+   }
+  }
+ },
+ "error_picks": [
+  {
+   "tag": "FP on zero-AMF slide",
+   "row_id": 7552,
+   "image_id": "7553.png",
+   "filename": "532.tiff",
+   "y_true": 0,
+   "p_amf": 0.721,
+   "majority": "NMF",
+   "e1": "NMF",
+   "e2": "NMF",
+   "e3": null
+  },
+  {
+   "tag": "FP on zero-AMF slide",
+   "row_id": 7644,
+   "image_id": "7645.png",
+   "filename": "545.tiff",
+   "y_true": 0,
+   "p_amf": 0.702,
+   "majority": "NMF",
+   "e1": "NMF",
+   "e2": "NMF",
+   "e3": null
+  },
+  {
+   "tag": "FP on zero-AMF slide",
+   "row_id": 11598,
+   "image_id": "11599.png",
+   "filename": "522.tiff",
+   "y_true": 0,
+   "p_amf": 0.63,
+   "majority": "NMF",
+   "e1": "NMF",
+   "e2": "NMF",
+   "e3": "NMF"
+  },
+  {
+   "tag": "FN on AMF crop",
+   "row_id": 7331,
+   "image_id": "7332.png",
+   "filename": "509.tiff",
+   "y_true": 1,
+   "p_amf": 0.0,
+   "majority": "AMF",
+   "e1": "AMF",
+   "e2": "AMF",
+   "e3": null
+  },
+  {
+   "tag": "FN on AMF crop",
+   "row_id": 11596,
+   "image_id": "11597.png",
+   "filename": "517.tiff",
+   "y_true": 1,
+   "p_amf": 0.0,
+   "majority": "AMF",
+   "e1": "NMF",
+   "e2": "AMF",
+   "e3": "AMF"
+  },
+  {
+   "tag": "FN on AMF crop",
+   "row_id": 7379,
+   "image_id": "7380.png",
+   "filename": "519.tiff",
+   "y_true": 1,
+   "p_amf": 0.0,
+   "majority": "AMF",
+   "e1": "NMF",
+   "e2": "AMF",
+   "e3": "AMF"
+  },
+  {
+   "tag": "misclassified, contested crop",
+   "row_id": 11690,
+   "image_id": "11691.png",
+   "filename": "526.tiff",
+   "y_true": 0,
+   "p_amf": 1.0,
+   "majority": "NMF",
+   "e1": "AMF",
+   "e2": "NMF",
+   "e3": "NMF"
+  },
+  {
+   "tag": "misclassified, contested crop",
+   "row_id": 11638,
+   "image_id": "11639.png",
+   "filename": "526.tiff",
+   "y_true": 0,
+   "p_amf": 1.0,
+   "majority": "NMF",
+   "e1": "NMF",
+   "e2": "NMF",
+   "e3": "AMF"
+  },
+  {
+   "tag": "misclassified, contested crop",
+   "row_id": 11596,
+   "image_id": "11597.png",
+   "filename": "517.tiff",
+   "y_true": 1,
+   "p_amf": 0.0,
+   "majority": "AMF",
+   "e1": "NMF",
+   "e2": "AMF",
+   "e3": "AMF"
+  }
+ ],
+ "meta": {
+  "protocol_refs": [
+   "scripts/q3_nested_cv.py",
+   "scripts/q4_lodo_matrix.py"
+  ],
+  "split_seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "inner_axis_random_state": 0,
+  "C_GRID": [
+   0.001,
+   0.01,
+   1.0
+  ],
+  "N_BOOT": 10000,
+  "THR": 0.5,
+  "feature_index_sha256": "8a3d1b0962a728a1493f3871cb6bad5c15e03062eb0367493b7e71a1ce188e7c"
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "protocol": "fixed value option (locked when the transfer matrix was computed)",
+ "fm": "uni2h",
+ "head": "H1_lr",
+ "C": 0.001,
+ "class_weight": "balanced",
+ "threshold": 0.5,
+ "derivation": "C values selected by the Q3 uni2h/H1_lr balanced outer folds = [0.001, 0.001, 0.001, 0.01, 1.0]; the median is used",
+ "q3_selected_hypers_sha256": "a0ef4d28e83dda29793e8de9e87d8a5bd609a89a83f00b8a30f2c838a487dcf8",
+ "target_zero_contact": "no test-time augmentation, no target reweighting, no threshold adjustment, no target-domain model selection"
+}

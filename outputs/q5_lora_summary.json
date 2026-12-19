@@ -1,0 +1,58 @@
+{
+ "backbone": "virchow2 (DINOv3 access request denied)",
+ "lora_r": 8,
+ "target_modules": [
+  "qkv(融合投影,覆盖Q/V/K 全路径——按投影粒度如实记录)"
+ ],
+ "lora_alpha": 16,
+ "lora_alpha_rationale": "spec 未定值；锁定 16=2r 惯例（peft 0.21.2 默认实为 8）",
+ "batch": 16,
+ "lr": 0.0001,
+ "wd": 0.0001,
+ "epoch_cap": 100,
+ "patience": 10,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "seed_rule": "torch.manual_seed(seed*100+fold) 于 build_model；打乱 generator 同源",
+ "trainable_params_note": "LoRA 适配器+线性头（基座全冻结）",
+ "n_par": 1315842,
+ "grad_checkpointing": true,
+ "precision": "基座 fp32 + autocast fp16 + GradScaler",
+ "peak_vram_gib": 5.75,
+ "smoke": false,
+ "ba_mean": 0.7369879671492962,
+ "ba_sd": 0.026039067913231528,
+ "per_seed": [
+  {
+   "fm": "virchow2",
+   "head": "lora_r8",
+   "seed": 0,
+   "ba": 0.753481186689,
+   "auroc": 0.835812248907472,
+   "sens": 0.6457564575645757,
+   "spec": 0.8612059158134243
+  },
+  {
+   "fm": "virchow2",
+   "head": "lora_r8",
+   "seed": 1,
+   "ba": 0.750513204790751,
+   "auroc": 0.8283503142198658,
+   "sens": 0.6273062730627307,
+   "spec": 0.8737201365187713
+  },
+  {
+   "fm": "virchow2",
+   "head": "lora_r8",
+   "seed": 2,
+   "ba": 0.7069695099681372,
+   "auroc": 0.8289611223757289,
+   "sens": 0.5129151291512916,
+   "spec": 0.9010238907849829
+  }
+ ],
+ "wall_sec": 16535.7
+}

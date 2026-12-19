@@ -1,0 +1,28 @@
+{
+ "pool6_melanoma": {
+  "ba": 0.6683,
+  "ci_lo": 0.639,
+  "ci_hi": 0.697,
+  "frozen_value": 0.6683311713663211
+ },
+ "loeo_kappa_ci": {
+  "expert1": {
+   "n": 333,
+   "kappa": 0.5041,
+   "ci_lo": 0.39,
+   "ci_hi": 0.612
+  },
+  "expert2": {
+   "n": 373,
+   "kappa": 0.3459,
+   "ci_lo": 0.252,
+   "ci_hi": 0.439
+  },
+  "expert3": {
+   "n": 297,
+   "kappa": 0.7737,
+   "ci_lo": 0.67,
+   "ci_hi": 0.864
+  }
+ }
+}
