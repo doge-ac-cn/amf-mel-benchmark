@@ -1,6 +1,6 @@
 # AMF-MEL — Analysis pipeline and benchmark data
 
-Analysis pipeline and released results for the study *"Atypical mitotic figure classification in melanoma: in-domain performance and cross-tumor-type transfer with pathology foundation models"*.
+Analysis pipeline and released results for the study *"Atypical mitotic figure classification in human melanoma: in-domain performance and cross-tumor-type transfer with pathology foundation models"*.
 
 The study asks three questions about the human melanoma domain of the public MIDOG 2025 Atypical Classification Train Set: how common atypical mitotic figures (AMFs) are and how consistently experts label them; how accurately frozen pathology foundation-model features classify them; and whether classifiers require melanoma-specific training data. All reported numbers trace to the released result files in `outputs/`, and the analysis chain can be re-run from the released scripts and the public data (feature extraction additionally requires the gated foundation-model weights and a 16 GB GPU).
 
@@ -20,8 +20,8 @@ curl -LO https://midog2025.deepmicroscopy.org/data/MIDOG25_Atypical_Classificati
 
 | Path | Contents |
 |---|---|
-| `scripts/` | Full analysis pipeline: reconciliation (`t2_reconciliation.py`), feature extraction (`t3_full_extraction.py`), in-domain benchmark (`q3_nested_cv.py`), 7×7 transfer matrix (`q4_lodo_matrix.py`), LoRA and released-model references (`q5_lora_lite.py`, `q5_reference_anchor.py`), ablations (`q_ablations.py`, `q_ablation_a4_macenko.py`), operating points and label consistency (`q8_operating_points.py`, `q8_loeo.py`), figures (`q10_figs_v3.py`), robustness analyses (`q11_robustness.py`, `q11c_allpairs.py`, `q11d_review_ci.py`, `q11b_error_fig.py`) |
-| `outputs/` | Released result files: benchmark table, 7×7 matrices with paired intervals, OOF prediction archives, anchor summaries, ablation table, label census, deviant-row list, operating-point and leave-one-expert-out tables, robustness summaries, final figures |
+| `scripts/` | Full analysis pipeline: reconciliation (`t2_reconciliation.py`), feature extraction (`t3_full_extraction.py`), in-domain benchmark (`q3_nested_cv.py`), 7×7 transfer matrix (`q4_lodo_matrix.py`), LoRA and released-model references (`q5_lora_lite.py`, `q5_reference_anchor.py`), ablations (`q_ablations.py`, `q_ablation_a4_macenko.py`), operating points and label consistency (`q8_operating_points.py`, `q8_loeo.py`), figures (`q10_figs_v3.py`), robustness analyses (`q11_robustness.py`, `q11c_allpairs.py`, `q11d_melanoma_ci.py`, `q11b_error_fig.py`) |
+| `outputs/` | Released result files: benchmark table, 7×7 matrices with paired intervals, OOF prediction archives, anchor summaries, ablation table, label census, deviant-row list, operating-point and leave-one-expert-out tables, robustness summaries, environment and memory snapshots, final figures |
 | `configs/` | Fixed protocol values: backbone registry (fingerprints, licenses, loading recipes), transfer regularization |
 | `data/` | Released label CSV (SHA-256 checksummed); place the downloaded image zip here and unzip |
 | `docs_amf_definition_excerpt.md` | Verbatim AMF/NMF morphological criteria |
@@ -44,7 +44,7 @@ python scripts/q11_robustness.py             # robustness analyses
 python scripts/extract_uni2h_128.py          # 126-px features for the resolution ablation
 python scripts/q_ablation_a4_macenko.py      # stain-normalization ablation
 python scripts/q11c_allpairs.py              # all-pairs point estimates
-python scripts/q11d_review_ci.py             # supplementary intervals
+python scripts/q11d_melanoma_ci.py             # supplementary intervals
 python scripts/q11b_error_fig.py             # error-example figure
 ```
 

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-# q11d_review_ci.py — supplementary interval computations:
+# q11d_melanoma_ci.py — supplementary interval computations:
 #   (1) pool6 -> melanoma balanced accuracy with a slide-level bootstrap CI, replicating the
 #       q4 pool6 arm (LR, C=1e-3, balanced, trained on the six merged non-melanoma domains);
 #       regression anchor: BA must reproduce the frozen 0.6683 (q4_pool6_supplementary.csv).
 #   (2) per-expert Cohen's kappa with bootstrap 95% CI on the three-expert rows, from the
 #       frozen leave-one-expert-out pair-level archive (q8_loeo_pairs.csv.gz).
-# Run from repo root: ~/.venvs/amf-mel/bin/python scripts/q11d_review_ci.py
+# Run from repo root: python scripts/q11d_melanoma_ci.py
 import json
 import os
 import zlib
@@ -100,7 +100,7 @@ def kappa_cis():
 
 if __name__ == "__main__":
     res = dict(pool6_melanoma=pool6_ci(), loeo_kappa_ci=kappa_cis())
-    outp = os.path.join(ROOT, "outputs", "q11d_review_ci.json")
+    outp = os.path.join(ROOT, "outputs", "q11d_melanoma_ci.json")
     with open(outp, "w") as f:
         json.dump(res, f, indent=1)
     print("saved", outp)

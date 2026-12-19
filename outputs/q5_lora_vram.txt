@@ -1,0 +1,8 @@
+# LoRA training run, device memory snapshot (nvidia-smi samples: used MiB, total MiB, utilization %; 2026-10-21 11:48:44)
+15213 MiB, 16303 MiB, 99 %
+15213 MiB, 16303 MiB, 98 %
+15215 MiB, 16303 MiB, 98 %
+15327 MiB, 16303 MiB, 99 %
+15354 MiB, 16303 MiB, 94 %
+15409 MiB, 16303 MiB, 98 %
+--- peak, process level (from q5_lora_summary.json peak_vram_gib) ---
